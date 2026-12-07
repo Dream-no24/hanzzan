@@ -1,16 +1,16 @@
 # hanzzan
 
-HY-End Flutter project.
+Mobile group/room application built with Flutter for the 2024 HY-End 2nd Project Competition.
 
-## Getting Started
+## Project Structure (`lib/`)
 
-This project is a starting point for a Flutter application.
+- `main.dart`: Application entry point (`MainScreen`)
+- `mainScreenDir/`: Core screens including `main_screen.dart`, `room_screen.dart`, `profile_screen.dart`, and `profile_edit_screen.dart`
+- `UserInfo/`: User profile and state models
 
-A few resources to get you started if this is your first Flutter project:
+## Running Locally
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
