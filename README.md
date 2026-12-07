@@ -1,6 +1,10 @@
 # hanzzan
 
-Mobile group/room application built with Flutter for the 2024 HY-End 2nd Project Competition.
+Mobile group and meal-matching app built with Flutter for the 2024 HY-End 2nd Project Competition.
+
+[![hanzzan Demo Video](https://img.youtube.com/vi/GvibS8MfoNA/hqdefault.jpg)](https://www.youtube.com/watch?v=GvibS8MfoNA)
+
+Presentation & demo video: [함께해서 행복한 밥 한 끼, 한짠 (YouTube)](https://www.youtube.com/watch?v=GvibS8MfoNA)
 
 ## Project Structure (`lib/`)
 
